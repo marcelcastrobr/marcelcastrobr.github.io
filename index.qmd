@@ -1,15 +1,18 @@
 ---
-#title: "Marcel Castro"
 listing:
-  contents: 
+  contents:
     - posts
+    - "!posts/YYYY-MM-DD-Template.ipynb"
   sort: "date desc"
-  type: default
-  categories: true
+  template: explorer.ejs
+  page-size: 10000
   sort-ui: false
   filter-ui: false
 page-layout: full
-title-block-banner: true
+css: explorer.css
+include-after-body:
+  text: |
+    <script src="explorer.js" defer></script>
+resources:
+  - explorer.js
 ---
-
-
