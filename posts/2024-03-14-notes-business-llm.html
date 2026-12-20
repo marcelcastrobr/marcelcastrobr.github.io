@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2024-03-14">
+
+<title>Generative AI and Business Needs – Marcel Castro</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-142fb7623fef2f1ccbb5d230caf4d47c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-RK1QNXR9TB"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RK1QNXR9TB', { 'anonymize_ip': true});
+</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Marcel Castro</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Notebooks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://marcelcastrobr.github.io/my_ml_links/"> 
+<span class="menu-text">Links</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/marcelcastrobr/marcelcastrobr.github.io/blob/main/cv/cv-marcelcastro.pdf"> <i class="bi bi-filetype-pdf" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://marcelcastrobr.github.io/my_ml_links/"> <i class="bi bi-diagram-3-fill" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://huggingface.co/marcelcastrobr"> <i class="bi bi-emoji-smile" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/marcelcastrobr"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/marcelcastrobr/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Generative AI and Business Needs</h1>
+                                <div class="quarto-categories">
+                <div class="quarto-category">Machine learning</div>
+                <div class="quarto-category">ML notes</div>
+              </div>
+                  </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">March 14, 2024</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#lookout-for-agentic-ai-in-20205" id="toc-lookout-for-agentic-ai-in-20205" class="nav-link active" data-scroll-target="#lookout-for-agentic-ai-in-20205">Lookout for Agentic AI in 20205</a></li>
+  <li><a href="#generative-ai-in-the-enterprise-looking-into-2024" id="toc-generative-ai-in-the-enterprise-looking-into-2024" class="nav-link" data-scroll-target="#generative-ai-in-the-enterprise-looking-into-2024">Generative AI in the Enterprise: Looking into 2024</a></li>
+  <li><a href="#cost-of-generative" id="toc-cost-of-generative" class="nav-link" data-scroll-target="#cost-of-generative">Cost of Generative</a></li>
+  <li><a href="#generative-ai-usecases-categories-and-kpis" id="toc-generative-ai-usecases-categories-and-kpis" class="nav-link" data-scroll-target="#generative-ai-usecases-categories-and-kpis">Generative AI Usecases Categories and KPIs</a>
+  <ul class="collapse">
+  <li><a href="#kpis-examples-for-generative-ai-applications" id="toc-kpis-examples-for-generative-ai-applications" class="nav-link" data-scroll-target="#kpis-examples-for-generative-ai-applications">KPIs examples for Generative AI Applications</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><strong>References</strong>:</a></li>
+  </ul></li>
+  <li><a href="#generative-ai-risks" id="toc-generative-ai-risks" class="nav-link" data-scroll-target="#generative-ai-risks">Generative AI Risks</a>
+  <ul class="collapse">
+  <li><a href="#some-news-examples" id="toc-some-news-examples" class="nav-link" data-scroll-target="#some-news-examples">Some News Examples:</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<p>This section show my notes on business considerations while talking about generative AI.</p>
+<section id="lookout-for-agentic-ai-in-20205" class="level2">
+<h2 class="anchored" data-anchor-id="lookout-for-agentic-ai-in-20205">Lookout for Agentic AI in 20205</h2>
+<p><a href="https://www.gartner.com/en/articles/intelligent-agent-in-ai?utm_medium=promotion&amp;utm_campaign=RM_GB_2024_ITTRND_WT_LP1_TTT25EBOOKARTICLE&amp;utm_term=hubpage">Agentic AI</a> is listed as one of the the Gartner Top 10 Strategic Technology Trends for 2025 (ref. <a href="https://www.gartner.com/en/articles/top-technology-trends-2025">Gartner</a>).</p>
+<p>As described by Gartner, “Agentic AI refers to software programs that are designed to independently make decisions and take actions to achieve specific goals.” Agentic AI can make decisions, take actions and even learn on its own to achieve a <strong>specific goal</strong>. Agentic AI operates in the following stages (ref. <a href="https://medium.com/@elisowski/ai-agents-vs-agentic-ai-whats-the-difference-and-why-does-it-matter-03159ee8c2b4">E. Lisowski</a>,):</p>
+<ul>
+<li>Perception: able to collect data around it.</li>
+<li>Reasoning: able to process data and derive insights.</li>
+<li>Action: able to perform tasks based on insights.</li>
+<li>Learning: able to adapt over time from feedback and experience.</li>
+</ul>
+<p>In order to perform the stages, it uses AI techniques with features like memory, planning, sensing the environment, using tools and safety guidelines to carry out tasks towards a specific goal.</p>
+<p>Picture below from Gartner presents the different levels of AI Agency found in ref. <a href="https://www.gartner.com/en/articles/top-technology-trends-2025">Gartner</a>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20250109101108881.png" class="img-fluid figure-img"></p>
+<figcaption>image-20250109101108881</figcaption>
+</figure>
+</div>
+<p>Picture by Gartner.</p>
+</section>
+<section id="generative-ai-in-the-enterprise-looking-into-2024" class="level2">
+<h2 class="anchored" data-anchor-id="generative-ai-in-the-enterprise-looking-into-2024">Generative AI in the Enterprise: Looking into 2024</h2>
+<p>Back in 2023 several AI specialist were highlighting 2023 as the year of POCs and 2024 the year of production. In this section I will try to identify some key data points to check what has happened in 2024.</p>
+<p>As described by <a href="https://menlovc.com/2024-the-state-of-generative-ai-in-the-enterprise/">Menlo Ventures</a>, the AI landscape is been rewritten in real time - AI spending surged 13.8Billion in 2024 - a signal that enterprises are shifting from POCs to production.</p>
+<p>Key factors based on Menlo report on <a href="https://menlovc.com/2024-the-state-of-generative-ai-in-the-enterprise/">“2024”: The State of Generative AI in the Enterprise”</a> are:</p>
+<ul>
+<li><p>foundation model investment dominates but application layer is growing fast.</p></li>
+<li><p>Few application layer solution in production - 1/3 been prototyped and evaluated</p></li>
+<li><p>Most valuable use cases inside enterprise still remain:</p>
+<ul>
+<li><strong>code copilots</strong> (51% adoption) and task specific copilots like AI DevOps Engineering and QA assistant for pipeline generation and test automation.</li>
+<li><strong>support chatbots</strong> capturing 31% enterprise adoption including 24/7, knowledge base support for internal employees and external customers.</li>
+<li><strong>enterprise search and retrieval</strong> with 27-28% adoption allowing semantic search across different systems like emails and document stores.</li>
+</ul></li>
+<li><p>Enterprise prioritize value over quick wins: <em>“Return on investment and industry-specific customization matter most when selecting new tools.”</em></p></li>
+<li><p>Vertical application are rising for domains such as healthcare, legal, financial services and media&amp;entertainment.</p></li>
+<li><p>multi-model strategy over single model: 3+ foundation models in the AI stack and using different models depending on the usecase or results. Close source model is still majority of usage with 81% market share.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219095304144.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219095304144</figcaption>
+</figure>
+</div></li>
+</ul>
+<p>Picture by Menlo Ventures,</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219093709040.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219093709040</figcaption>
+</figure>
+</div>
+<p>Picture by Menlo Ventures</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219095235486.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219095235486</figcaption>
+</figure>
+</div>
+<p>Picture by Menlo Ventures</p>
+<section id="augmenting-human-workflows-over-full-automation" class="level4">
+<h4 class="anchored" data-anchor-id="augmenting-human-workflows-over-full-automation">Augmenting human workflows over full automation</h4>
+<p>Here the new word is “Service-as-Software”: where AI-driven solution offer the capability of traditional service providers but operate entirely through software.</p>
+<blockquote class="blockquote">
+<p>“<strong>Service-as-Software</strong>”: where AI-driven solution offer the capability of traditional service providers but operate entirely through software.</p>
+</blockquote>
+<p><strong>Build versus buy</strong> is a decision factor, where Menlo has seen a near-even split of 47% solution been developed in-house while 53% sourced from vendors based on their survey of 600 US IT decision makers at enterprises with 50+ employees.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219094606298.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219094606298</figcaption>
+</figure>
+</div>
+<p>Picture by Menlo Ventures</p>
+</section>
+<section id="ai-agents-is-the-new-design-pattern-trend" class="level4">
+<h4 class="anchored" data-anchor-id="ai-agents-is-the-new-design-pattern-trend">AI Agents is the new design pattern trend</h4>
+<p>Retrieval Augmented Generation (RAG) still dominates the adoption by 51% but agentic architectures are already powering 12% of implementations.</p>
+<p>AI Agent automation is expected to drive the next wave of AI transformation from complex and multi-step tasks going beyond content generation and knowledge retrieval driving the need for new infrastructure such as agent authentication, tool integration platforms and specialized runtimes for AI-generated code.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219095711277.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219095711277</figcaption>
+</figure>
+</div>
+<p>Picture by Menlo Ventures</p>
+</section>
+<section id="ai-talent-drought-will-only-intensifies" class="level4">
+<h4 class="anchored" data-anchor-id="ai-talent-drought-will-only-intensifies">AI talent drought will only intensifies</h4>
+<p>The tech industry is encountering a talent drought - not only shortage of data scientist but also expert that bridge the gap between AI capabilities and domain-specific expertise. According to report “<a href="https://menlovc.com/perspective/ai-compensation-trends-the-real-cost-of-top-1-ai-technical-talent/">AI Compensation Trends: The Real Cost of Top 1% AI Technical Talent</a>”, AI scientists are at the forefront.</p>
+<p><em>For example, the median base salary for technical staff at top AI startups is currently $310,000 according to <a href="https://h1bdata.info/">H1B Salary Database</a>.</em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20241219100738873.png" class="img-fluid figure-img"></p>
+<figcaption>image-20241219100738873</figcaption>
+</figure>
+</div>
+<p>Picture by Menlo Ventures</p>
+</section>
+</section>
+<section id="cost-of-generative" class="level2">
+<h2 class="anchored" data-anchor-id="cost-of-generative">Cost of Generative</h2>
+<p>To better understand the cost of generative AI usecases, we describe in this section the main elements to consider in order to calculate the cost of generative AI applications.AI</p>
+<p>Picture below helps in understanding the multifaceted nature of expenses involved in deploying and maintaining generative AI solutions.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20240607100652721.png" class="img-fluid figure-img"></p>
+<figcaption>image-20240607100652721</figcaption>
+</figure>
+</div>
+<p>Here are some of the cost related to generative AI, which are composed by:</p>
+<ul>
+<li><strong>Application Implementation</strong>:
+<ul>
+<li><strong>Custom Application Build</strong>: Costs associated with building or modifying the custom application tailored for generative AI.</li>
+</ul></li>
+<li><strong>Model Cost</strong>:
+<ul>
+<li><strong>Foundation Models</strong>: Costs related to using base or customized foundational models for AI.</li>
+</ul></li>
+<li><strong>Infrastructure Cost</strong>:
+<ul>
+<li><strong>Cloud Infrastructure</strong>: Expenses related to cloud infrastructure required to support AI operations (either through an API or by deploying those models on computing instances).</li>
+</ul></li>
+<li><strong>Data Cost</strong>:
+<ul>
+<li><strong>Enterprise Data</strong>: Costs for acquiring and managing enterprise-specific data.</li>
+<li><strong>Data Science &amp; Engineering</strong>: Costs for data science and engineering efforts.</li>
+<li><strong>Data Governance &amp; Management</strong>: Expenses for managing and governing data.</li>
+<li><strong>Public/Vendor Data</strong>: Costs associated with obtaining data from public sources or vendors.</li>
+</ul></li>
+<li><strong>User Cost</strong>:
+<ul>
+<li><strong>User License</strong>: Costs for licensing users.(e.g.&nbsp;code assistant)</li>
+<li><strong>Enablement/Training</strong>: Expenses for training and enabling users to effectively use the AI system.</li>
+</ul></li>
+<li><strong>Consumption / Inference Cost</strong>:
+<ul>
+<li><strong>Context Size: prompt+answer</strong>: Costs depending on the size of the prompt and the answer generated.</li>
+<li><strong>Number of Interactions</strong>: Costs based on the number of interactions.</li>
+<li><strong>$ per token / computing instance</strong>: Costs calculated per token or per computing instance used.</li>
+</ul></li>
+</ul>
+</section>
+<section id="generative-ai-usecases-categories-and-kpis" class="level2">
+<h2 class="anchored" data-anchor-id="generative-ai-usecases-categories-and-kpis">Generative AI Usecases Categories and KPIs</h2>
+<p>The amount of investiment in generative AI lately has skyrocket. It jumpt from 2.85 billion US dollars in 2022 to 25.23 billion US dollars in 2023. (ref. <a href="https://spectrum.ieee.org/ai-index-202415">IEEE Spectrum</a>).</p>
+<p>This has also been reflected on the race on the foundation models lately, that is clearly seen by number of foundation models been released by big industry players like Amazon, Google, Meta, Microsoft and OpenAI for example.</p>
+<p>Generative AI is impacting every organization nowadays and an important aspect is how those organization can access the ROI (return of investiment) for generative AI. As described by <a href="https://www.gartner.com/en/articles/take-this-view-to-assess-roi-for-generative-ai">Gartner</a>, generative AI usecases can be divided in the following mix when considering <strong>value</strong> versus <strong>risk</strong>:</p>
+<p><strong>Quick wins</strong>: task specific usecases with productivity assistants such as <a href="https://aws.amazon.com/q/developer/">Amazon Q for Developer</a> and Microsoft 365 Copilot. Integrating these capabilities into other business process can help you maintain a competitive edge. Examples are: assistants/copilots, marketing generation and code assistants.</p>
+<p><strong>Differentiating use cases</strong>: industry specific or custom application that leverage your enterprise data in new ways extending your current process. Application such as Retrieval Augumented Generation (<strong>RAG</strong>) enables you to leaverage your enterprise data through for example the use of <a href="https://aws.amazon.com/q/business/">Amazon Q for Business</a> or <a href="https://aws.amazon.com/bedrock/">Amazon Bedrock</a>. This might lead to potential benefits such as revenue generation. Additional examples are: custom support apps, sales apps, and enterprise document search and summarization.</p>
+<p><strong>Transformational initiatives</strong>: has the potential to turn business and model upside down. Those transformative usecases comes with complexity, risk and cost and high potential for technical depth. Examples are the creation of fine tuning foundation models or even custom pre-trained foundation models such as <a href="https://arxiv.org/abs/2303.17564">BoombergGPT</a> - a foundation model specialized in financial domain.</p>
+<p><img src="assets/ml-notes/image-20240607092240764.png" alt="image-20240607092240764" style="zoom:50%;"></p>
+<section id="kpis-examples-for-generative-ai-applications" class="level3">
+<h3 class="anchored" data-anchor-id="kpis-examples-for-generative-ai-applications">KPIs examples for Generative AI Applications</h3>
+<p>Implementing and closely monitoring Key Performance Indicators (<strong>KPIs</strong>) is crucial to ensure that the costs associated with generative AI projects are managed effectively and remain within budgetary constraints.</p>
+<p>Example of KPIs per usecase mix that might be relevant to keep track on are:</p>
+<ul>
+<li><strong>Quick wins</strong>
+<ul>
+<li>number of stories completed, commits, changes per week</li>
+<li>deployment frequency, pull request interation time</li>
+<li>lines of code per developer, dev retention</li>
+<li>time to upskills associates/junior developers</li>
+</ul></li>
+<li><strong>Differentiating use cases</strong>
+<ul>
+<li>time saved to perform tasks (e.g.&nbsp;answer customer support question, create document/process/marketing)</li>
+<li>employee retention</li>
+<li>portion of time spent on customer / doing knoledge tasks</li>
+<li>Time to create content / analyze data / derive insights</li>
+<li>rework time (i.e.&nbsp;output quality)</li>
+<li>content output throughput (amount of task per resource)</li>
+<li>call sastisfaction scores</li>
+<li>Time to expert skills levels</li>
+<li>Amound of escalations</li>
+<li>incremental revenue on upsell/cross sell.</li>
+<li>customer retention / customer satisfaction</li>
+<li>Content quality / error rates</li>
+</ul></li>
+<li><strong>Transformational initiatives</strong>
+<ul>
+<li>market share</li>
+<li>generative AI product revenue.</li>
+<li>amount of market created</li>
+<li>time saved to access risk and complexity of contracts/insurance documents</li>
+<li>Claim cost/processing improvement</li>
+<li>Brand improvement</li>
+<li>reduce time to market (e.g.&nbsp;new drug discovery)</li>
+<li>reduce error rates (e.g.&nbsp;in medicine, law and finance)</li>
+<li>increase on opportunity and risk prediction</li>
+</ul></li>
+</ul>
+</section>
+<section id="references" class="level3">
+<h3 class="anchored" data-anchor-id="references"><strong>References</strong>:</h3>
+<ul>
+<li><p>ref1: <a href="https://spectrum.ieee.org/ai-index-202415">Graphs That Explain the State of AI in 2024 - The AI Index tracks the generative AI boom, model costs, and responsible AI use by IEEE Spectrum</a></p></li>
+<li><p>ref2: <a href="https://www.gartner.com/en/articles/take-this-view-to-assess-roi-for-generative-ai">Take This View to Assess ROI for Generative AIby Gartner</a></p></li>
+<li><p>ref3: <a href="https://www.gartner.com/en/documents/5188263">How to Calculate Business Value and Cost for Generative AI Use Cases by Gartner</a></p></li>
+<li><p>ref4: <a href="https://www.gartner.com/en/articles/top-technology-trends-2025">Gartner Top 10 Strategic Technology Trends for 202</a></p></li>
+</ul>
+</section>
+</section>
+<section id="generative-ai-risks" class="level2">
+<h2 class="anchored" data-anchor-id="generative-ai-risks">Generative AI Risks</h2>
+<section id="some-news-examples" class="level3">
+<h3 class="anchored" data-anchor-id="some-news-examples">Some News Examples:</h3>
+<p><strong>Driver uses ChatGPT hack to get dealer to agree to sell new car for $1 in ‘legally binding deal’ in blow for AI rollout</strong> - <a href="https://www.thesun.co.uk/motors/25091054/driver-uses-ai-loophole-buy-new-car-1/" class="uri">https://www.thesun.co.uk/motors/25091054/driver-uses-ai-loophole-buy-new-car-1/</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/ml-notes/image-20240403103226298.png" class="img-fluid figure-img"></p>
+<figcaption>image-20240403103226298</figcaption>
+</figure>
+</div>
+<p>Source: <a href="https://abovethelaw.com/2024/01/keep-your-firm-far-away-from-whatever-ai-chevy-was-using/" class="uri">https://abovethelaw.com/2024/01/keep-your-firm-far-away-from-whatever-ai-chevy-was-using/</a></p>
+<hr>
+<p>Adapted from the <a href="https://github.com/marcelcastrobr/my_ml_notes/blob/cac1c8974ead362070bf184ce86f32be56d0e4d8/docs/Business_LLM.md">original note</a> in <a href="https://github.com/marcelcastrobr/my_ml_notes">my_ml_notes</a>. The publication date follows the <a href="https://github.com/marcelcastrobr/my_ml_notes/commit/a3fd95a8">first commit</a>. Formatting and image paths have been adapted for this notebook.</p>
+<p>Copyright Amazon.com, Inc.&nbsp;or its affiliates. Documentation under <a href="https://github.com/marcelcastrobr/my_ml_notes/blob/cac1c8974ead362070bf184ce86f32be56d0e4d8/LICENSE">CC BY-SA 4.0</a>. Sample code under <a href="https://github.com/marcelcastrobr/my_ml_notes/blob/cac1c8974ead362070bf184ce86f32be56d0e4d8/LICENSE-SAMPLECODE">MIT-0</a>.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/marcelcastrobr\.github\.io\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<input type="hidden" id="giscus-base-theme" value="light">
+<input type="hidden" id="giscus-alt-theme" value="dark">
+<script>
+  function loadGiscus() {
+    // Function to get the theme based on body class
+    const getTheme = () => {
+      let baseTheme = document.getElementById('giscus-base-theme').value;
+      let altTheme = document.getElementById('giscus-alt-theme').value;
+      return document.body.classList.contains('quarto-dark') ? altTheme : baseTheme;
+    };
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.dataset.repo = "marcelcastrobr/marcelcastrobr.github.io";
+    script.dataset.repoId = "R_kgDOIwFH3A";
+    script.dataset.category = "General";
+    script.dataset.categoryId = "DIC_kwDOIwFH3M4Cjnq1";
+    script.dataset.mapping = "title";
+    script.dataset.reactionsEnabled = "1";
+    script.dataset.emitMetadata = "0";
+    script.dataset.inputPosition = "top";
+    script.dataset.theme = getTheme();
+    script.dataset.lang = "en";
+    script.crossOrigin = "anonymous";
+    // Append the script to the desired div instead of at the end of the body
+    document.getElementById("quarto-content").appendChild(script);
+  }
+  loadGiscus();
+</script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Copyright 2023, Marcel Castro</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

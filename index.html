@@ -86,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-comments','listing-freeze','listing-title-block-banner','listing-title','listing-date','listing-date-modified','listing-categories','listing-draft','listing-description','listing-toc','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-aliases','listing-output-file','listing-layout','listing-jupyter','listing-badges','listing-from',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-comments','listing-freeze','listing-title-block-banner','listing-title','listing-date','listing-date-modified','listing-categories','listing-draft','listing-description','listing-toc','listing-path','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-execute','listing-aliases','listing-output-file','listing-layout','listing-jupyter','listing-badges','listing-from',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-comments","listing-freeze","listing-title-block-banner","listing-title","listing-date","listing-date-modified","listing-categories","listing-draft","listing-description","listing-toc","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-aliases","listing-output-file","listing-layout","listing-jupyter","listing-badges","listing-from"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-comments","listing-freeze","listing-title-block-banner","listing-title","listing-date","listing-date-modified","listing-categories","listing-draft","listing-description","listing-toc","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-execute","listing-aliases","listing-output-file","listing-layout","listing-jupyter","listing-badges","listing-from"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -159,10 +159,6 @@ window.Quarto = {
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://marcelcastrobr.github.io/my_ml_notes/"> 
-<span class="menu-text">Notes</span></a>
-  </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Notebooks</span></a>
@@ -301,7 +297,7 @@ window.Quarto = {
       
     </div>
   </div>
-  <h2 class="anchored">Full archive <span role="status">36 articles</span></h2>
+  <h2 class="anchored">Full archive <span role="status">54 articles</span></h2>
   
     <a class="entry" data-group="AI agents" data-tags="Skills, Agent, ClaudeCode" href="./posts/2026-01-29-Skills-Context-Engineering.html">
       <time>Feb 2, 2026</time><strong>Skills: the art of progressive disclosure in the era of context engineering</strong><span>AI agents</span>
@@ -359,16 +355,44 @@ window.Quarto = {
       <time>Oct 1, 2024</time><strong>Thinking Tokens</strong><span>Model internals</span>
     </a>
   
+    <a class="entry" data-group="Data platforms" data-tags="Data platforms,ML notes" href="./posts/2024-09-03-notes-eu-data-act.html">
+      <time>Sep 3, 2024</time><strong>EU Data Act</strong><span>Data platforms</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-09-03-notes-regulation.html">
+      <time>Sep 3, 2024</time><strong>AI Regulation</strong><span>Machine learning</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-06-14-notes-responsible-ai.html">
+      <time>Jun 14, 2024</time><strong>Responsible AI in the Generative AI Era</strong><span>Machine learning</span>
+    </a>
+  
+    <a class="entry" data-group="AI agents" data-tags="AI agents,ML notes" href="./posts/2024-06-11-notes-ai-agents.html">
+      <time>Jun 11, 2024</time><strong>AI Agents</strong><span>AI agents</span>
+    </a>
+  
     <a class="entry" data-group="Model internals" data-tags="machine_learning, transformers, LLM" href="./posts/2024-05-25-OptimizingLLM.html">
       <time>May 25, 2024</time><strong>Overview of LLM Optimizations Techniques</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2024-05-25-notes-mixtureofexperts.html">
+      <time>May 25, 2024</time><strong>Mixture of Experts (MoE)</strong><span>Model internals</span>
     </a>
   
     <a class="entry" data-group="Model internals" data-tags="sagemaker,transformers,NLP,MoE" href="./posts/2024-05-19-UnderstandingMistureOfExperts.html">
       <time>May 19, 2024</time><strong>Understanding Mixture of Experts</strong><span>Model internals</span>
     </a>
   
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2024-05-08-notes-finetune-llms.html">
+      <time>May 8, 2024</time><strong>Finetune LLMs</strong><span>Model internals</span>
+    </a>
+  
     <a class="entry" data-group="Model internals" data-tags="" href="./posts/2024-04-07-flashattention.html">
       <time>Apr 7, 2024</time><strong>Flash Attention - Fast and Memory Efficient Attention Mechanism</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-04-05-notes-security-llm.html">
+      <time>Apr 5, 2024</time><strong>Security and Compliance</strong><span>Machine learning</span>
     </a>
   
     <a class="entry" data-group="Model internals" data-tags="NLP,transfomers,PyTorch" href="./posts/2024-04-01-TransformerAttentionMechanism.html">
@@ -379,8 +403,52 @@ window.Quarto = {
       <time>Mar 26, 2024</time><strong>Text Moderation - Toxicity Classification using Amazon Comprehend API</strong><span>Machine learning</span>
     </a>
   
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2024-03-14-notes-training-llms.html">
+      <time>Mar 14, 2024</time><strong>Training LLMs</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-03-14-notes-business-llm.html">
+      <time>Mar 14, 2024</time><strong>Generative AI and Business Needs</strong><span>Machine learning</span>
+    </a>
+  
     <a class="entry" data-group="Data platforms" data-tags="" href="./posts/2024-03-11-sagemakermodelparaleleism.html">
       <time>Mar 11, 2024</time><strong>Train Falcon with near-linear scaling using Sharded Data Parallelism technique in SageMaker Model Parallelism Library</strong><span>Data platforms</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-03-05-notes-weather-prediction.html">
+      <time>Mar 5, 2024</time><strong>Weather prediction</strong><span>Machine learning</span>
+    </a>
+  
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2024-02-14-notes-embeddings.html">
+      <time>Feb 14, 2024</time><strong>The World of Embedding in Natural Language Processing</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2024-02-14-notes-inference-llms.html">
+      <time>Feb 14, 2024</time><strong>Inference LLMs: Large Language Model in Operation</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-02-14-notes-sustainability.html">
+      <time>Feb 14, 2024</time><strong>Sustainability in the world of AI/ML</strong><span>Machine learning</span>
+    </a>
+  
+    <a class="entry" data-group="AI agents" data-tags="AI agents,ML notes" href="./posts/2024-01-10-notes-rag.html">
+      <time>Jan 10, 2024</time><strong>Retrieval Augmented Generation</strong><span>AI agents</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2024-01-10-notes-evaluating-llms.html">
+      <time>Jan 10, 2024</time><strong>Evaluating LLMs</strong><span>Machine learning</span>
+    </a>
+  
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2023-11-14-notes-optimizing-llm.html">
+      <time>Nov 14, 2023</time><strong>Overview of LLM Optimizations Techniques</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Model internals" data-tags="Model internals,ML notes" href="./posts/2023-11-14-notes-large-language-models.html">
+      <time>Nov 14, 2023</time><strong>Large Language Models</strong><span>Model internals</span>
+    </a>
+  
+    <a class="entry" data-group="Machine learning" data-tags="Machine learning,ML notes" href="./posts/2023-11-14-notes-forecasting.html">
+      <time>Nov 14, 2023</time><strong>Forecasting</strong><span>Machine learning</span>
     </a>
   
     <a class="entry" data-group="AI agents" data-tags="" href="./posts/2023-06-09-chatconversation.html">
