@@ -10,7 +10,8 @@ const topics = [
    '<path d="M9 15V44A21 9 0 0 0 51 44V15Z"/><path d="M9 29A21 9 0 0 0 51 29"/><ellipse cx="30" cy="15" rx="21" ry="9"/>']
 ]
 const posts = items.map(item => {
-  const match = topics.find(t => t[2]?.test(item.path))
+  const match = topics.find(t => item.categories?.includes(t[0]))
+    || topics.find(t => t[2]?.test(item.path))
   return {...item, topic: (match || topics[2])[0]}
 })
 const route = [
