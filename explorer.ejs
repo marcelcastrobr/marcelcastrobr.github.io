@@ -1,0 +1,70 @@
+<%
+const topics = [
+  ['AI agents', 'Tools, skills & context', /agent|claude|context|mcp|prompt|chatgpt|chatconversation|falcon/i,
+   '<path d="M12 14L30 30 49 11M30 30L47 48M30 30L10 46"/><circle cx="12" cy="14" r="6"/><circle cx="49" cy="11" r="6"/><circle cx="10" cy="46" r="6"/><circle cx="47" cy="48" r="6"/><rect x="20" y="20" width="20" height="20" rx="7"/>'],
+  ['Model internals', 'Attention & reasoning', /attention|deepseek|experts|thinking|optimizing|divergence/i,
+   '<path d="M4 39L30 26 56 39 30 53Z"/><path d="M4 29L30 16 56 29 30 43Z"/><path d="M4 19L30 6 56 19 30 33Z"/>'],
+  ['Machine learning', 'Training & evaluation', null,
+   '<path d="M7 6V52H56M10 44Q29 42 32 24T55 9" fill="none"/><circle cx="15" cy="35" r="3"/><circle cx="26" cy="48" r="3"/><circle cx="43" cy="24" r="3"/><circle cx="28" cy="15" r="3"/>'],
+  ['Data platforms', 'Snowflake, Spark & cloud', /snowflake|spark|sagemaker|workspace|platform|monitoring/i,
+   '<path d="M9 15V44A21 9 0 0 0 51 44V15Z"/><path d="M9 29A21 9 0 0 0 51 29"/><ellipse cx="30" cy="15" rx="21" ry="9"/>']
+]
+const posts = items.map(item => {
+  const match = topics.find(t => t[2]?.test(item.path))
+  return {...item, topic: (match || topics[2])[0]}
+})
+const route = [
+  ['pytorchfromscratch', 'Build a model in PyTorch'],
+  ['TransformerAttentionMechanism', 'Understand attention'],
+  ['flashattention', 'Explore FlashAttention']
+]
+%>
+```{=html}
+<div id="explorer">
+  <header>
+    <small>Marcel Castro / Notebooks</small>
+    <h1>Explore AI &amp; machine learning</h1>
+    <p>Experiments, technical notes and working examples from my notebooks.</p>
+    <label><i class="bi bi-search"></i>
+      <input type="search" aria-label="Search notebooks" placeholder="Search notebooks by title or topic">
+    </label>
+  </header>
+  <div class="topics">
+    <% for (const [name, subtitle, , icon] of topics) { %>
+    <button type="button" data-topic="<%= name %>" aria-pressed="false">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><%= icon %></svg>
+      <strong><%= name %></strong><span><%= subtitle %></span>
+    </button>
+    <% } %>
+  </div>
+  <div class="chips">
+    <% for (const name of ['All', ...topics.map(t => t[0])]) { %>
+      <button type="button" data-topic="<%= name %>" aria-pressed="<%= name === 'All' %>"><%= name %></button>
+    <% } %>
+  </div>
+  <div id="featured">
+    <section class="pathway">
+      <h2>Start here</h2>
+      <% route.forEach(([slug, title], n) => {
+        const post = posts.find(p => p.path.toLowerCase().includes(slug.toLowerCase()))
+        if (post) { %>
+          <a href="<%= post.path %>"><b>0<%= n+1 %></b><%= title %></a>
+      <% } }) %>
+    </section>
+    <h2>Latest articles</h2>
+    <div class="latest">
+      <% for (const post of posts.slice(0,3)) { %>
+        <a href="<%= post.path %>"><small><%= post.topic %></small>
+          <strong><%- post.title %></strong><time><%= post.date %></time></a>
+      <% } %>
+    </div>
+  </div>
+  <h2>Full archive <span role="status"><%= posts.length %> articles</span></h2>
+  <% for (const post of posts) { %>
+    <a class="entry" data-group="<%= post.topic %>" data-tags="<%- post.categories || '' %>" href="<%= post.path %>">
+      <time><%= post.date %></time><strong><%- post.title %></strong><span><%= post.topic %></span>
+    </a>
+  <% } %>
+  <button id="reset-results" hidden>No matches. Clear search and filters</button>
+</div>
+```
