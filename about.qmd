@@ -1,36 +1,52 @@
 ---
-title: "About"
-image: ./posts/marcel.jpeg
-about:
-  template: solana
-  links:
-    
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/marcelcastrobr/
-    - icon: github
-      text: Github
-      href: https://github.com/marcelcastrobr
-    - icon: bi-filetype-pdf
-      text: CV
-      href: https://github.com/marcelcastrobr/marcelcastrobr.github.io/blob/main/cv/cv-marcelcastro.pdf
-
+title: About
+template-partials:
+  - about-title/title-block.html
+page-layout: full
+css: about.css
+image: posts/marcel.jpeg
+resources:
+  - posts/marcel.jpeg
+description: "Marcel Castro writes about AI, machine learning and data platforms from Norway."
 ---
 
-**marcelcastrobr@gmail.com**
-
-
-
-> I made this website to capture my learning in the field of artificial intelligence, machine learning, data science and devops. Check [post and notebooks](https://marcelcastrobr.github.io/) .
-
-
-
-I am Marcel Cavalcanti de Castro, born in Brazil and working in Norway.
-
-- **2004**: start working as a network engineer in Brazil working with embedded linux and wireless ad-hoc/mesh network to provide internet access to rural areas.
-- **2006:** decided to move to Karlstad, Sweden to pursue my Ph.D. in computer science on wireless mesh networks. A lot of fun working with mathematical models, simulation and testbed experiment to check reality. :smile:
-
-- **2010**: got my first  :baby:.  Love the experience. :baby_symbol:
-- **2011:** second and last  :baby:. Family completed. :family_man_woman_girl_boy:  
-- **2012:** moved to Kongsberg, Norway to work in the energy sector. 
-
+```{=html}
+<div id="profile">
+  <header>
+    <img src="posts/marcel.jpeg" alt="Marcel Castro" width="348" height="544">
+    <div>
+      <span class="eyebrow">About me</span>
+      <h1>Marcel Castro</h1>
+      <p class="intro">I’m a Brazilian engineer based in Norway. I write about AI, machine learning and the data platforms behind them.</p>
+      <p>During my PhD, I tested mathematical models against real wireless networks. I still learn that way. These notebooks are where I work through an idea, run the code and share what I find.</p>
+      <nav aria-label="Contact and profiles">
+        <a href="mailto:marcelcastrobr@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email me</a>
+        <a href="https://www.linkedin.com/in/marcelcastrobr/">LinkedIn</a>
+        <a href="https://github.com/marcelcastrobr">GitHub</a>
+        <a href="https://github.com/marcelcastrobr/marcelcastrobr.github.io/blob/main/cv/cv-marcelcastro.pdf">CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+  <section>
+    <h2>Selected notebooks</h2>
+    <div class="reading">
+      <a href="posts/2024-04-07-flashattention.html"><span class="eyebrow">Model internals</span>How FlashAttention saves memory</a>
+      <a href="posts/2025-08-26-sparkinSnowflake.html"><span class="eyebrow">Data platforms</span>Running Spark in Snowflake</a>
+      <a href="posts/2026-01-03-UsingLoopsinClaudeCode.html"><span class="eyebrow">AI agents</span>Using loops in Claude Code</a>
+    </div>
+  </section>
+  <section>
+    <h2>From wireless networks to AI</h2>
+    <dl>
+      <dt>Brazil</dt><dd>I worked on embedded Linux and wireless mesh networks to bring internet access to rural communities.</dd>
+      <dt>2006</dt><dd>I moved to Sweden for a PhD in computer science at Karlstad University, where I studied wireless mesh networks.</dd>
+      <dt>2010–11</dt><dd>I became a dad in 2010. Our second child arrived a year later.</dd>
+      <dt>2012</dt><dd>I moved to Kongsberg, Norway, to work on safety and reliability in the energy industry.</dd>
+      <dt>2019</dt><dd>As a senior data scientist at TechnipFMC, I built time series pipelines and deployed machine learning models.</dd>
+      <dt>2022</dt><dd>I joined Amazon Web Services as a senior solutions architect, helping teams design cloud applications and run machine learning workloads.</dd>
+      <dt>2026</dt><dd>On this site, I’ve been exploring how AI agents use context and when to give them new instructions.</dd>
+    </dl>
+    <a href="index.html">Browse all notebooks →</a>
+  </section>
+</div>
+```
