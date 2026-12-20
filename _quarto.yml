@@ -11,8 +11,6 @@ website:
     background: primary
     search: true
     left: 
-      - text: Notes
-        href: https://marcelcastrobr.github.io/my_ml_notes/
       - text: Notebooks
         file: index.qmd
       - about.qmd
